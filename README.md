@@ -1,20 +1,19 @@
-# Documentação Paraguaia
+# Documentação Paraguaia 🇵🇾
 
 ## Objetivo
 
-Este repositório contém as informações que obtive até o momento, por experiência
-própria ou de terceiros, sobre como solicitar documentos no Paraguai. 
+Reúno aqui as informações que coletei até agora, por experiência própria ou de
+terceiros, sobre como solicitar documentos no Paraguai.
 
-## Documentos
+## Documentos 📑
 
-* Residência temporária está detalhado [aqui](./residencia/temporaria/README.md).
+* Residência temporária: detalhes [aqui](./residencia/temporaria/README.md).
 * Cédula de identidade: a detalhar.
 * Carteira de motorista: a detalhar.
 * Registro de contribuinte (RUC): a detalhar.
 
-## Nota
+## Nota ⚠️
 
-Este repositório contém informações que podem estar imprecisas e tem como
-objetivo principal me orientar no futuro sobre os procedimentos que
-terei de fazer novamente. Sugestões de melhorias podem ser submetidas como
-"Pull Requests".
+As informações podem ter imprecisões e servem principalmente como referência
+rápida para eu repetir procedimentos no futuro. Sugestões de melhorias são
+bem-vindas via Pull Request.

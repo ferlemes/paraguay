@@ -1,10 +1,9 @@
-# Certidão de antecedentes criminais da Interpol
+# Certidão de antecedentes criminais da Interpol 🛂
 
 ## A certidão
 
-Para solicitar esta certidão, comparecer ao órgão atento ao ponto de que vários
-órgão públicos tem restrições quanto a roupas permitidas para acesso ao local
-(ex. bermudas, chinelos, regatas,..).
+Para solicitar esta certidão, compareça ao órgão atento às restrições de
+vestimenta comuns em repartições públicas (ex.: bermudas, chinelos, regatas).
 
 ![Fachada](fachada_interpol.png)
 
@@ -18,14 +17,14 @@ Um exemplo de como é a certidão encontra-se abaixo:
 
 ### Requisitos
 * Cópia do documento de identificação (RG, CIN ou Passaporte) autenticada por uma escribania;
-* Requer duas fotos 3x4 coloridas com fundo branco
+* Duas fotos 3x4 coloridas com fundo branco.
 
 ### Custo
-Aproximadamente Gs 112.500 (valor pode sofrer alterações com o tempo).
+Aproximadamente Gs 112.500 (valor sujeito a alteração).
 
 ---
 
-## Requisitos adicionais para a certidão 
+## Requisitos adicionais para a certidão ✅
 
 É necessário coletar três carimbos para fazer o processo de legalização desta
 certidão, de forma que seja aceita para processos como: solicitar residência
@@ -33,8 +32,8 @@ ou cédula de identidade.
 
 ### Carimbo de Talento Humano
 
-Comparecer no departamento de Talento Humano da Policia Nacional para solicitar
-o carimbo de talento humano.
+Compareça ao departamento de Talento Humano da Polícia Nacional para solicitar
+o carimbo correspondente.
 
 ![Fachada Talentos Humanos](fachada_talentos_humanos.png)
 
@@ -45,7 +44,7 @@ o carimbo de talento humano.
 
 Este carimbo não tem custo.
 
-### Carimbo da Comandancia Nacional
+### Carimbo da Comandância Nacional
 
 ![Fachada Comandancia da Policia Nacional](fachada_comandancia.png)
 
@@ -60,7 +59,7 @@ Este carimbo não tem custo.
 ### Carimbo no Ministério do Interior
 
 Dentro do Departamento de Identificaciones, procurar o guichê onde se solicita
-o carimbo do ministério do interior.
+o carimbo do Ministério do Interior.
 
 ![Fachada do Depto. de Identificaciones](fachada_depto_identificaciones.png)
 
